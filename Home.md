@@ -37,3 +37,4 @@ warnings.filterwarnings(action='ignore')
 category = ['옷', '음악', '게임', '강아지']
 "
 insert categories what you want here
+
