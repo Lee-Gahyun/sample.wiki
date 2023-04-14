@@ -8,7 +8,6 @@
 !pip3 install JPype1-py3
 
 !pip3 install konlpy
-
 !pip3 install soynlp
 
 !JAVA_HOME="C:\Program Files\Java\jdk-16.0.2"`
