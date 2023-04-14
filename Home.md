@@ -5,6 +5,7 @@ my/firebase/functions.py
 
 1. Guide
 > install konlpy and soynlp
+
 "
 !pip3 install konlpy
 !pip3 install soynlp
@@ -15,6 +16,7 @@ my/firebase/functions.py
 
 3. Training Dataset
 > import
+
 "
 from soynlp.tokenizer import RegexTokenizer
 from gensim.models import word2vec
@@ -24,6 +26,7 @@ import pandas as pd
 
 4. Documentation
 > import
+
 "
 from sklearn.metrics.pairwise import cosine_similarity
 from sklearn.feature_extraction.text import CountVectorizer
@@ -33,6 +36,7 @@ warnings.filterwarnings(action='ignore')
 "
 
 > Setting Category
+
 "
 category = ['옷', '음악', '게임', '강아지']
 "
