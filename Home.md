@@ -43,6 +43,7 @@ category = ['옷', '음악', '게임', '강아지']
 insert categories what you want here
 
 > How to works
+
 First. Cut the keywords that get from Keybert into spaces.
 Second. Check the words in the trained model.
 Third. "max_score = 0.79999" Set the minimum score that considered similarity between the word and the category. The higher score has more similarity.
